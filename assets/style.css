@@ -1,6 +1,3 @@
-/* =====================
-   THEME VARIABLES
-===================== */
 :root {
     --bg: #f4f6f8;
     --text: #1f2937;
@@ -15,7 +12,6 @@
     --danger-text: #742a2a;
 }
 
-/* (dark mode nanti aktif lewat body.dark) */
 body.dark {
     --bg: #0f172a;
     --text: #e5e7eb;
@@ -30,9 +26,7 @@ body.dark {
     --danger-text: #fecaca;
 }
 
-/* =====================
-   RESET & GLOBAL
-===================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -46,18 +40,14 @@ body {
     line-height: 1.6;
 }
 
-/* =====================
-   CONTAINER
-===================== */
+
 .container {
     max-width: 1200px;
     margin: auto;
     padding: 20px;
 }
 
-/* =====================
-   NAVBAR / HEADER
-===================== */
+
 header {
     background: var(--primary);
     color: white;
@@ -88,9 +78,7 @@ header nav a:hover {
     text-decoration: underline;
 }
 
-/* =====================
-   SEARCH BOX
-===================== */
+
 .search-box {
     display: flex;
     gap: 10px;
@@ -119,18 +107,14 @@ header nav a:hover {
     background: var(--primary-hover);
 }
 
-/* =====================
-   GRID PRODUK
-===================== */
+
 .produk {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 22px;
 }
 
-/* =====================
-   CARD PRODUK
-===================== */
+
 .card {
     background: var(--card);
     border-radius: 16px;
@@ -165,9 +149,7 @@ header nav a:hover {
     margin-bottom: 12px;
 }
 
-/* =====================
-   BUTTON GLOBAL
-===================== */
+
 .btn {
     display: inline-block;
     background: var(--primary);
@@ -184,9 +166,7 @@ header nav a:hover {
     background: var(--primary-hover);
 }
 
-/* =====================
-   DETAIL PRODUK
-===================== */
+
 .detail-container {
     max-width: 900px;
     background: var(--card);
@@ -214,9 +194,7 @@ header nav a:hover {
     color: var(--text);
 }
 
-/* =====================
-   FORM UMUM (ADMIN)
-===================== */
+
 .form-box {
     max-width: 450px;
     margin: 40px auto;
@@ -249,9 +227,7 @@ header nav a:hover {
     color: var(--text);
 }
 
-/* =====================
-   LOGIN PAGE
-===================== */
+
 .login-page {
     min-height: 100vh;
     display: flex;
@@ -290,9 +266,7 @@ header nav a:hover {
     color: var(--text);
 }
 
-/* =====================
-   ALERT
-===================== */
+
 .alert {
     background: var(--danger-bg);
     color: var(--danger-text);
@@ -302,9 +276,6 @@ header nav a:hover {
     text-align: center;
 }
 
-/* =====================
-   TABLE ADMIN
-===================== */
 .table-box {
     background: var(--card);
     padding: 22px;
@@ -327,9 +298,6 @@ th {
     color: white;
 }
 
-/* =====================
-   RESPONSIVE
-===================== */
 @media (max-width: 768px) {
     .detail-container {
         grid-template-columns: 1fr;
@@ -344,132 +312,4 @@ th {
     .login-box {
         width: 90%;
     }
-}
-
-/* =====================
-   DARK MODE TOGGLE
-===================== */
-.theme-toggle {
-    margin-left: 15px;
-    background: rgba(255,255,255,0.2);
-    border: none;
-    color: white;
-    font-size: 18px;
-    padding: 6px 10px;
-    border-radius: 50%;
-    cursor: pointer;
-    transition: background .2s;
-}
-
-.theme-toggle:hover {
-    background: rgba(255,255,255,0.35);
-}
-
-/* Dark mode navbar button fix */
-body.dark .theme-toggle {
-    background: rgba(255,255,255,0.15);
-}
-
-/* =====================
-   DARK MODE
-===================== */
-body.dark {
-    background: #0f172a;
-    color: #e5e7eb;
-}
-
-/* NAVBAR */
-body.dark header {
-    background: #020617; /* dark navy */
-}
-
-body.dark header h1 {
-    color: #f8fafc;
-}
-
-body.dark header nav a {
-    color: #cbd5f5;
-}
-
-body.dark header nav a:hover {
-    color: #ffffff;
-}
-
-/* SEARCH */
-body.dark .search-box input {
-    background: #020617;
-    color: #e5e7eb;
-    border: 1px solid #334155;
-}
-
-body.dark .search-box button {
-    background: #16a34a;
-}
-
-body.dark .search-box button:hover {
-    background: #15803d;
-}
-
-/* CARD */
-body.dark .card {
-    background: #020617;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
-}
-
-body.dark .card h3 {
-    color: #f1f5f9;
-}
-
-body.dark .harga {
-    color: #22c55e;
-}
-
-/* DETAIL */
-body.dark .detail-container {
-    background: #020617;
-}
-
-body.dark .detail-container p {
-    color: #cbd5f5;
-}
-
-/* TABLE ADMIN */
-body.dark .table-box,
-body.dark table {
-    background: #020617;
-}
-
-body.dark th {
-    background: #022c22;
-}
-
-body.dark td {
-    color: #e5e7eb;
-}
-
-/* FORM */
-body.dark .form-box,
-body.dark .login-box {
-    background: #020617;
-}
-
-body.dark input,
-body.dark textarea,
-body.dark select {
-    background: #020617;
-    color: #e5e7eb;
-    border: 1px solid #334155;
-}
-
-/* BUTTON */
-body.dark .btn {
-    background: #16a34a;
-}
-
-body.dark .btn:hover {
-    background: #15803d;
-}
-
-body.dark .navbar {
-    background: #020617;
 }

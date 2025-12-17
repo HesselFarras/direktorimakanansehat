@@ -37,7 +37,7 @@ if (!$p) {
     <div class="detail-card">
         <div class="detail-image">
             <img src="upload/<?= htmlspecialchars($p['gambar']); ?>"
-                 alt="<?= htmlspecialchars($p['nama_produk']); ?>">
+                alt="<?= htmlspecialchars($p['nama_produk']); ?>">
         </div>
 
         <div class="detail-info">

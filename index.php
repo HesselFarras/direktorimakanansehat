@@ -6,8 +6,8 @@ $cari = isset($_GET['cari'])
     : '';
 
 $query = "SELECT * FROM produk 
-          WHERE nama_produk LIKE '%$cari%' 
-          ORDER BY id_produk DESC";
+        WHERE nama_produk LIKE '%$cari%' 
+        ORDER BY id_produk DESC";
 
 $result = mysqli_query($conn, $query);
 ?>
